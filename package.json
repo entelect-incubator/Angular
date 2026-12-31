@@ -27,7 +27,7 @@
     "@esbuild/linux-x64": "0.28.2"
   },
   "devDependencies": {
-    "nx": "24.0.6",
-    "oxlint": "1.93.0"
+    "nx": "24.1.0",
+    "oxlint": "1.95.0"
   }
 }
